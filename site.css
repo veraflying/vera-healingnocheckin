@@ -67,7 +67,11 @@ h3{margin:0;font-size:1.05rem}
 
 /* 首頁分頁卡 */
 .doors{display:grid;gap:14px;grid-template-columns:1fr}
-.event{display:flex;flex-direction:column;gap:8px;align-items:flex-start;background:#fff;border:1px solid var(--gold);border-radius:20px;padding:22px;margin:18px 0 22px;box-shadow:0 6px 20px rgba(122,90,154,.07)}
+.event{display:grid;grid-template-columns:1fr;gap:18px;background:#fff;border:1px solid var(--gold);border-radius:20px;padding:22px;margin:18px 0 22px;box-shadow:0 6px 20px rgba(122,90,154,.07)}
+.event .poster img{display:block;width:100%;height:auto;border-radius:12px}
+.event .info{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.event .fine{margin:0}
+@media (min-width:720px){.event{grid-template-columns:260px 1fr;align-items:start}}
 .event .eyebrow{margin:0;font-size:.8rem;letter-spacing:.12em;color:var(--gold)}
 .event b{font-family:var(--font-display);font-size:1.35rem}
 .event .when{margin:0;font-size:1rem;line-height:1.7;background:var(--pink);border-left:3px solid var(--gold);border-radius:8px;padding:8px 12px}
